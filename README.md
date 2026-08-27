@@ -17,7 +17,7 @@
 ### 🛠️ Tech Stack
 
 **Languages:**  
-`Python` • `SQL` • `Scala` • `Java (Basics)`
+`Python` • `SQL`
 
 **Data Engineering & Big Data:**  
 `PySpark` • `Kafka` • `Hive` • `Hadoop`
